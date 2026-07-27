@@ -8,11 +8,7 @@ Chaque équipe a ensuite présenté le fruit du travail de cette seule journée 
 
 # Team "Les loups"
 
-- [Nadia](https://github.com/nadiabena)
-- [Maria](https://github.com/JOVITQ)
-- [Michaël](https://github.com/Rivanos)
-- [Kreshnik](https://github.com/beThek)
-- [Nidhal](https://www.degroofpetercam.be/fr/qui-sommes-nous/impact-societal) 
+Team member profile links removed from this public archive.
 
 
 # Remarque Générale :
